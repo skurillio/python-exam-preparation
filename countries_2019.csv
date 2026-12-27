@@ -1,0 +1,212 @@
+iso3,country,region,income_group,gdp_per_capita,log_gdp_pc,population,life_exp,internet_users,urban_share,trade_gdp,military_gdp,school_enroll
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,496.603,2.696,37856121.0,62.941,17.6,25.144,,1.171,
+ALB,Albania,Europe & Central Asia,Upper middle income,6069.439,3.783,2567801.0,79.467,68.55,56.764,75.382,1.281,99.015
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,4468.453,3.65,43294546.0,75.682,55.791,72.482,46.507,5.327,
+ASM,American Samoa,East Asia & Pacific,High income,12886.136,4.11,50209.0,72.751,,83.054,156.569,,
+AND,Andorra,Europe & Central Asia,High income,41257.805,4.616,76474.0,84.098,90.719,88.539,,,96.208
+AGO,Angola,Sub-Saharan Africa,Lower middle income,2507.868,3.399,32375632.0,63.051,32.129,66.664,60.371,1.768,
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,18896.372,4.276,91364.0,77.168,71.093,24.708,137.538,,
+ARG,Argentina,Latin America & Caribbean,Upper middle income,9955.975,3.998,44973465.0,76.847,79.947,91.857,32.631,0.7,110.46
+ARM,Armenia,Europe & Central Asia,Upper middle income,4597.229,3.662,2962500.0,76.222,66.544,65.005,97.847,4.788,86.826
+ABW,Aruba,Latin America & Caribbean,High income,30654.485,4.486,109203.0,76.019,,62.288,137.923,,139.321
+AUS,Australia,East Asia & Pacific,High income,55194.759,4.742,25334826.0,82.9,93.61,87.302,46.002,1.88,144.057
+AUT,Austria,Europe & Central Asia,High income,49885.995,4.698,8879920.0,81.895,87.752,68.318,108.207,0.753,101.544
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,4805.754,3.682,10024283.0,73.29,81.1,58.131,85.818,3.849,107.864
+BHS,"Bahamas, The",Latin America & Caribbean,High income,33640.337,4.527,394675.0,71.408,90.693,81.826,68.787,,78.567
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,27259.744,4.436,1483756.0,80.471,99.702,100.0,135.418,4.03,102.128
+BGD,Bangladesh,South Asia,Lower middle income,2129.799,3.328,164913055.0,72.625,30.383,30.823,31.578,1.244,65.119
+BRB,Barbados,Latin America & Caribbean,High income,21929.436,4.341,281207.0,76.495,70.307,59.284,,,106.086
+BLR,Belarus,Europe & Central Asia,Upper middle income,6837.773,3.835,9419758.0,74.227,82.789,77.455,130.85,1.396,100.439
+BEL,Belgium,Europe & Central Asia,High income,46716.623,4.669,11488980.0,81.995,90.275,87.096,165.465,0.887,156.635
+BLZ,Belize,Latin America & Caribbean,Upper middle income,6171.614,3.79,385829.0,72.577,58.765,42.908,102.442,1.017,87.453
+BEN,Benin,Sub-Saharan Africa,Lower middle income,1130.821,3.053,12726755.0,59.888,20.501,48.713,63.681,0.473,
+BMU,Bermuda,North America,High income,115798.041,5.064,64107.0,81.251,,100.0,77.56,,
+BTN,Bhutan,South Asia,Lower middle income,3576.88,3.554,764824.0,72.005,74.179,39.075,76.124,,90.619
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,4203.155,3.624,11671386.0,67.82,47.475,69.733,45.821,1.451,88.824
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,6122.375,3.787,3345533.0,77.394,69.946,49.465,94.516,0.807,85.54
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,7172.09,3.856,2332083.0,67.167,48.823,66.327,83.093,3.081,
+BRA,Brazil,Latin America & Caribbean,Upper middle income,9029.833,3.956,207455459.0,75.809,73.912,86.68,28.89,1.383,103.668
+BRN,Brunei Darussalam,East Asia & Pacific,High income,30426.573,4.483,442680.0,75.049,95.0,74.792,108.51,3.079,88.291
+BGR,Bulgaria,Europe & Central Asia,High income,10354.25,4.015,6616726.0,75.112,67.947,73.716,125.26,3.145,102.657
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,764.853,2.884,20961952.0,60.184,9.272,26.119,60.409,2.213,40.077
+BDI,Burundi,Sub-Saharan Africa,Low income,234.311,2.37,12255336.0,62.18,6.072,18.786,,2.808,41.835
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,4380.781,3.642,514104.0,75.449,61.943,71.625,103.603,0.432,95.29
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2225.877,3.348,16481304.0,70.127,52.306,39.583,115.737,1.622,49.734
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,1555.227,3.192,25506095.0,61.695,36.539,53.949,43.379,1.065,
+CAN,Canada,North America,High income,46352.97,4.666,37618495.0,82.159,91.913,81.736,66.171,1.285,110.98
+CYM,Cayman Islands,Latin America & Caribbean,High income,88254.29,4.946,67327.0,79.052,,100.0,114.839,,88.123
+CAF,Central African Republic,Sub-Saharan Africa,Low income,449.228,2.652,4944703.0,31.53,7.509,41.78,50.066,1.79,
+TCD,Chad,Sub-Saharan Africa,Low income,893.336,2.951,16685223.0,52.993,7.618,24.273,46.678,1.574,20.193
+CHI,Channel Islands,Europe & Central Asia,High income,60564.629,4.782,165639.0,81.2,,32.824,,,
+CHL,Chile,Latin America & Caribbean,High income,14496.935,4.161,19197744.0,80.324,85.018,88.127,57.607,1.865,104.406
+CHN,China,East Asia & Pacific,Upper middle income,10342.901,4.015,1407745000.0,77.94,64.081,62.71,35.454,1.683,
+COL,Colombia,Latin America & Caribbean,Upper middle income,6472.545,3.811,49907985.0,76.793,65.007,77.46,37.559,3.146,101.989
+COM,Comoros,Sub-Saharan Africa,Lower middle income,1519.264,3.182,786578.0,65.662,16.384,31.729,42.268,,
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,504.004,2.702,92947442.0,60.242,13.03,42.875,60.914,0.694,
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,2488.425,3.396,5616661.0,63.152,16.116,63.518,91.576,2.146,
+CRI,Costa Rica,Latin America & Caribbean,High income,12951.859,4.112,4999553.0,80.296,81.203,77.044,65.419,,132.849
+CIV,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,2141.768,3.331,28193009.0,60.274,36.289,51.351,44.66,0.888,53.792
+HRV,Croatia,Europe & Central Asia,High income,15563.735,4.192,3949390.0,78.224,79.08,56.303,101.395,1.604,105.136
+CUB,Cuba,Latin America & Caribbean,Upper middle income,9232.261,3.965,11202846.0,77.413,67.971,77.073,22.821,,100.468
+CUW,Curacao,Latin America & Caribbean,High income,19220.687,4.284,157441.0,76.492,,91.371,,,
+CYP,Cyprus,Europe & Central Asia,High income,29227.168,4.466,1286671.0,81.454,86.064,66.768,150.506,1.77,101.017
+CZE,Czechia,Europe & Central Asia,High income,24062.719,4.381,10671870.0,79.229,80.867,72.788,138.155,1.133,100.216
+DNK,Denmark,Europe & Central Asia,High income,59404.266,4.774,5814422.0,81.451,98.046,88.21,111.891,1.299,129.311
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2837.169,3.453,1088709.0,64.381,58.476,71.742,320.939,,
+DMA,Dominica,Latin America & Caribbean,Upper middle income,9491.15,3.977,67880.0,71.305,73.382,71.438,,,105.626
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,8183.016,3.913,10894043.0,73.112,79.715,73.54,50.913,0.69,81.856
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,6205.058,3.793,17340021.0,77.286,59.2,63.063,48.083,2.18,93.837
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2962.989,3.472,107553158.0,71.213,57.283,42.481,41.124,1.181,77.909
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,4320.117,3.635,6222318.0,71.725,50.491,72.415,76.042,1.18,64.849
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,6804.149,3.833,1670177.0,62.297,49.134,70.118,94.879,1.308,
+EST,Estonia,Europe & Central Asia,High income,24021.25,4.381,1326898.0,78.646,90.229,69.579,140.352,1.998,112.287
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,3913.146,3.593,1179874.0,59.85,43.934,24.346,86.641,1.89,
+ETH,Ethiopia,Sub-Saharan Africa,Low income,793.473,2.9,115737383.0,65.741,15.985,21.249,28.815,0.58,
+FRO,Faroe Islands,Europe & Central Asia,High income,63070.723,4.8,51790.0,82.391,,38.395,108.623,,
+FJI,Fiji,East Asia & Pacific,Upper middle income,5842.073,3.767,914899.0,67.009,63.218,56.71,110.696,1.445,91.876
+FIN,Finland,Europe & Central Asia,High income,48358.181,4.684,5521606.0,81.983,89.607,72.743,80.564,1.361,144.613
+FRA,France,Europe & Central Asia,High income,40408.285,4.606,67382061.0,82.827,83.34,78.689,66.429,1.853,104.077
+PYF,French Polynesia,East Asia & Pacific,High income,21582.589,4.334,279034.0,83.195,,61.782,63.306,,
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,7441.179,3.872,2267706.0,67.337,59.518,89.903,73.428,1.582,70.264
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,738.187,2.868,2456844.0,64.427,31.118,61.643,55.998,0.797,
+GEO,Georgia,Europe & Central Asia,Upper middle income,4741.283,3.676,3720161.0,74.165,68.847,58.63,117.81,1.76,111.901
+DEU,Germany,Europe & Central Asia,High income,47656.2,4.678,83092962.0,81.293,88.135,81.305,79.073,1.24,101.153
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,2186.658,3.34,31258945.0,64.455,22.073,55.725,76.825,0.344,71.188
+GRC,Greece,Europe & Central Asia,High income,19335.36,4.286,10721582.0,81.639,75.671,78.189,80.59,2.596,106.528
+GRL,Greenland,Europe & Central Asia,High income,53309.204,4.727,56225.0,71.409,,87.022,92.191,,
+GRD,Grenada,Latin America & Caribbean,Upper middle income,10462.793,4.02,115981.0,74.971,64.313,36.135,,,
+GUM,Guam,East Asia & Pacific,High income,39274.943,4.594,161808.0,76.645,,94.08,78.065,,
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,4511.998,3.654,17103803.0,71.639,44.401,54.188,45.517,0.43,52.556
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,1031.341,3.013,13034346.0,59.379,23.89,36.128,78.415,1.473,
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,811.21,2.909,1967696.0,62.161,17.921,43.875,49.944,1.494,
+GUY,Guyana,Latin America & Caribbean,High income,6405.824,3.807,807665.0,69.067,55.313,26.426,,1.3,
+HTI,Haiti,Latin America & Caribbean,Lower middle income,1352.172,3.131,11105163.0,64.328,35.764,52.007,44.569,0.086,
+HND,Honduras,Latin America & Caribbean,Lower middle income,2502.327,3.398,9943633.0,72.124,39.388,56.379,99.46,1.578,64.352
+HKG,"Hong Kong SAR, China",East Asia & Pacific,High income,48359.001,4.684,7507900.0,85.156,91.743,100.0,353.744,,105.069
+HUN,Hungary,Europe & Central Asia,High income,17012.86,4.231,9694824.0,76.32,80.372,70.457,159.926,1.328,102.439
+ISL,Iceland,Europe & Central Asia,High income,69296.314,4.841,360563.0,83.163,99.505,93.977,83.792,,112.034
+IND,India,South Asia,Lower middle income,2041.429,3.31,1389030312.0,70.746,29.524,33.814,39.905,2.546,75.872
+IDN,Indonesia,East Asia & Pacific,Upper middle income,4106.949,3.614,272489381.0,70.349,47.691,55.738,37.628,0.729,94.947
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,3997.494,3.602,87051648.0,76.855,72.451,75.204,48.592,2.147,
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,5671.857,3.754,41192171.0,71.245,44.326,69.868,68.99,3.237,
+IRL,Ireland,Europe & Central Asia,High income,81827.669,4.913,4976456.0,82.702,87.0,63.274,257.653,0.273,137.076
+IMN,Isle of Man,Europe & Central Asia,High income,87127.552,4.94,83957.0,80.74,,52.179,,,
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,44091.868,4.644,9054000.0,82.805,86.788,91.615,56.528,5.072,97.885
+ITA,Italy,Europe & Central Asia,High income,33812.789,4.529,59729081.0,83.498,67.851,69.505,58.694,1.306,101.742
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,6030.689,3.78,2823271.0,71.532,70.841,56.696,,1.682,85.762
+JPN,Japan,East Asia & Pacific,High income,41424.866,4.617,126633000.0,84.356,92.73,91.716,34.358,0.992,100.66
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,4557.793,3.659,10671891.0,76.865,70.085,91.516,,4.566,89.51
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,9457.126,3.976,19209555.0,73.658,81.878,59.083,64.859,1.021,96.537
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,1960.408,3.292,51202827.0,62.939,22.669,31.19,31.759,1.113,
+KIR,Kiribati,East Asia & Pacific,Lower middle income,1750.24,3.243,123921.0,65.866,41.793,56.285,98.357,,
+KOR,"Korea, Rep.",East Asia & Pacific,High income,33826.944,4.529,51764822.0,83.227,96.158,81.29,71.447,2.519,98.381
+XKX,Kosovo,Europe & Central Asia,Upper middle income,4415.699,3.645,1788891.0,77.249,,44.0,85.753,0.832,
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,31707.874,4.501,4442316.0,81.97,99.543,100.0,91.686,5.323,
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,1421.999,3.153,6590211.0,71.6,64.1,34.881,94.43,2.711,91.669
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,2589.321,3.413,7237636.0,67.911,47.032,35.907,,,64.986
+LVA,Latvia,Europe & Central Asia,High income,17294.975,4.238,1913822.0,75.388,86.135,68.066,125.292,2.09,107.602
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,8905.88,3.95,5794594.0,78.208,81.481,89.499,62.981,4.739,65.277
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,1082.057,3.034,2209405.0,55.249,42.302,38.604,140.517,1.875,
+LBR,Liberia,Sub-Saharan Africa,Low income,658.164,2.818,5043721.0,61.232,19.896,52.855,,0.419,
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,9963.195,3.998,6951033.0,72.941,71.404,87.822,78.994,,
+LIE,Liechtenstein,Europe & Central Asia,High income,166907.839,5.222,38563.0,84.161,93.146,14.607,,,119.21
+LTU,Lithuania,Europe & Central Asia,High income,19608.794,4.292,2811089.0,76.283,81.582,67.246,148.375,1.984,106.836
+LUX,Luxembourg,Europe & Central Asia,High income,112696.649,5.052,620001.0,82.639,97.121,93.259,382.661,0.546,106.947
+MAC,"Macao SAR, China",East Asia & Pacific,High income,81882.696,4.913,672000.0,83.929,86.468,100.0,115.231,,90.669
+MDG,Madagascar,Sub-Saharan Africa,Low income,499.819,2.699,28219554.0,63.504,9.379,30.305,62.601,0.545,32.816
+MWI,Malawi,Sub-Saharan Africa,Low income,580.889,2.764,19025752.0,64.995,11.059,16.138,44.195,0.761,35.521
+MYS,Malaysia,East Asia & Pacific,Upper middle income,10920.192,4.038,33440596.0,75.9,84.187,74.838,123.029,0.893,75.323
+MDV,Maldives,South Asia,Upper middle income,11740.272,4.07,487731.0,79.707,77.47,40.049,137.125,,68.086
+MLI,Mali,Sub-Saharan Africa,Low income,971.949,2.988,21068405.0,59.217,24.96,28.352,53.999,2.753,
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,32421.909,4.511,503912.0,82.659,85.779,94.933,233.07,0.491,100.816
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,5292.34,3.724,44007.0,66.047,49.757,76.942,153.008,,92.646
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,1767.073,3.247,4467708.0,67.64,25.098,56.06,93.487,1.996,37.579
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,11568.253,4.063,1265985.0,74.236,61.73,39.251,127.941,0.149,93.135
+MEX,Mexico,Latin America & Caribbean,Upper middle income,10369.555,4.016,125762982.0,74.53,69.632,78.356,77.462,0.509,105.516
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,3581.727,3.554,110282.0,66.196,37.974,22.359,106.582,,
+MDA,Moldova,Europe & Central Asia,Upper middle income,4405.334,3.644,2664224.0,70.181,73.326,40.772,87.632,0.362,95.651
+MCO,Monaco,Europe & Central Asia,High income,193746.73,5.287,38109.0,86.151,98.0,100.0,,,
+MNG,Mongolia,East Asia & Pacific,Upper middle income,4347.546,3.638,3267673.0,71.053,51.08,67.828,124.397,0.662,88.746
+MNE,Montenegro,Europe & Central Asia,Upper middle income,8749.256,3.942,626753.0,76.683,73.477,65.169,110.016,1.334,91.84
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,3508.098,3.545,36210898.0,74.245,84.12,61.843,75.998,2.866,79.344
+MOZ,Mozambique,Sub-Saharan Africa,Low income,519.093,2.715,29884380.0,61.306,12.479,33.418,105.591,1.388,
+MMR,Myanmar,East Asia & Pacific,Lower middle income,1425.99,3.154,52640713.0,66.457,36.541,30.078,,2.19,
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,4731.921,3.675,2650494.0,63.546,49.776,48.002,82.901,3.297,79.013
+NRU,Naoero,East Asia & Pacific,High income,10801.771,4.033,11587.0,61.393,74.738,100.0,155.907,,86.113
+NPL,Nepal,South Asia,Lower middle income,1203.143,3.08,28414064.0,69.299,33.337,65.987,49.25,1.236,80.28
+NLD,Netherlands,Europe & Central Asia,High income,53554.901,4.729,17344874.0,82.112,93.289,93.89,160.677,1.292,114.804
+NCL,New Caledonia,East Asia & Pacific,High income,33411.336,4.524,283606.0,77.262,,67.157,58.21,,
+NZL,New Zealand,East Asia & Pacific,High income,42872.268,4.632,4970300.0,82.056,89.864,83.805,54.461,1.293,120.266
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,1958.621,3.292,6483657.0,73.764,39.011,58.541,94.042,0.605,
+NER,Niger,Sub-Saharan Africa,Low income,541.266,2.733,22947757.0,60.031,11.285,16.813,39.289,1.917,
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,3189.813,3.504,209485641.0,53.009,29.744,58.961,,0.459,
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,6718.858,3.827,1876262.0,76.602,81.413,60.629,138.576,1.159,82.531
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,24496.665,4.389,48129.0,77.844,,91.616,104.75,,
+NOR,Norway,Europe & Central Asia,High income,79329.308,4.899,5347896.0,82.959,98.0,82.494,68.88,1.844,119.421
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,19180.186,4.283,4591241.0,79.946,90.259,79.578,86.478,7.439,102.141
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,1390.417,3.143,230800899.0,66.729,17.071,37.109,28.906,3.506,38.751
+PLW,Palau,East Asia & Pacific,High income,15841.892,4.2,17798.0,68.982,,79.28,115.498,,
+PAN,Panama,Latin America & Caribbean,High income,16477.907,4.217,4234700.0,78.514,63.628,65.753,80.429,,
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,2575.773,3.411,9609010.0,65.331,13.624,13.928,,0.363,46.267
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,5821.182,3.765,6515058.0,73.668,68.518,64.985,71.222,0.974,
+PER,Peru,Latin America & Caribbean,Upper middle income,7037.008,3.847,32449303.0,76.275,59.951,83.103,46.944,1.206,99.53
+PHL,Philippines,East Asia & Pacific,Upper middle income,3400.789,3.532,110804683.0,69.68,43.027,53.716,68.842,1.131,85.382
+POL,Poland,Europe & Central Asia,High income,15874.522,4.201,37965475.0,77.905,80.436,59.963,101.581,1.953,109.753
+PRT,Portugal,Europe & Central Asia,High income,23343.363,4.368,10286263.0,81.676,75.346,61.115,86.771,1.374,119.519
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,31830.528,4.503,3302691.0,81.438,77.736,93.952,107.571,,
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,66841.301,4.825,2638657.0,82.945,99.653,99.119,90.046,,105.163
+ROU,Romania,Europe & Central Asia,High income,12909.61,4.111,19371648.0,75.607,73.657,52.893,84.906,1.831,86.407
+RUS,Russian Federation,Europe & Central Asia,High income,11447.701,4.059,145453291.0,73.084,82.642,74.622,49.229,3.86,100.472
+RWA,Rwanda,Sub-Saharan Africa,Low income,823.355,2.916,12776103.0,66.691,21.358,22.971,48.893,1.198,44.078
+WSM,Samoa,East Asia & Pacific,Upper middle income,4351.942,3.639,209780.0,70.269,,18.415,83.331,,
+SMR,San Marino,Europe & Central Asia,High income,46627.0,4.669,34663.0,85.257,67.851,97.1,307.265,,61.006
+STP,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,1935.293,3.287,213392.0,68.043,44.258,67.913,67.575,,
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,29566.793,4.471,30063799.0,78.313,95.725,83.639,56.794,7.795,104.048
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,1431.181,3.156,16352922.0,67.668,43.38,49.944,64.236,1.525,44.462
+SRB,Serbia,Europe & Central Asia,Upper middle income,7755.633,3.89,6945235.0,75.937,77.417,61.049,107.577,2.182,94.472
+SYC,Seychelles,Sub-Saharan Africa,High income,19141.512,4.282,97625.0,74.046,76.634,44.005,173.408,1.16,100.826
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,843.713,2.926,7731991.0,59.593,15.714,42.702,37.562,0.376,61.198
+SGP,Singapore,East Asia & Pacific,High income,66068.7,4.82,5703569.0,83.595,88.949,100.0,324.27,2.76,104.622
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,34861.47,4.542,40385.0,75.68,,100.0,,,
+SVK,Slovak Republic,Europe & Central Asia,High income,19406.059,4.288,5454147.0,77.666,82.854,53.367,183.723,1.703,91.325
+SVN,Slovenia,Europe & Central Asia,High income,25814.169,4.412,2088385.0,81.529,83.108,55.452,160.044,1.063,111.37
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,2223.659,3.347,728147.0,69.981,22.489,27.275,82.999,,
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,539.955,2.732,16030971.0,57.249,2.731,51.642,70.298,0.829,
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,6533.711,3.815,59587885.0,66.071,69.697,63.413,53.898,0.882,103.789
+ESP,Spain,Europe & Central Asia,High income,29786.525,4.474,47118501.0,83.832,90.719,79.635,66.366,1.225,119.379
+LKA,Sri Lanka,South Asia,Upper middle income,4081.948,3.611,21803000.0,76.698,32.021,19.495,49.426,1.752,
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,23595.492,4.373,46952.0,71.54,69.435,31.412,,,118.921
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,11764.394,4.071,177661.0,72.249,61.081,24.248,,,88.346
+MAF,St. Martin (French part),Latin America & Caribbean,High income,19033.065,4.28,34267.0,80.078,,100.0,,,
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,8740.594,3.942,104167.0,70.994,59.576,47.196,,,127.188
+SDN,Sudan,Sub-Saharan Africa,Low income,709.975,2.851,45548175.0,65.803,,34.473,26.12,1.629,43.538
+SUR,Suriname,Latin America & Caribbean,Upper middle income,6629.668,3.821,605768.0,71.773,62.034,66.037,,,74.411
+SWE,Sweden,Europe & Central Asia,High income,51648.989,4.713,10278887.0,83.11,94.493,87.709,92.751,1.097,136.641
+CHE,Switzerland,Europe & Central Asia,High income,85872.97,4.934,8575280.0,83.905,93.146,80.779,123.023,0.696,104.071
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,1109.539,3.045,20353534.0,70.97,,73.825,41.999,,
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,871.022,2.94,9529966.0,70.962,22.686,26.13,56.045,0.997,
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,1063.323,3.027,59174891.0,66.007,16.591,33.348,33.019,1.061,30.182
+THA,Thailand,East Asia & Pacific,Upper middle income,7605.697,3.881,71522271.0,77.197,66.652,55.927,109.69,1.327,81.721
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,1562.365,3.194,1300945.0,66.496,28.005,29.115,70.614,1.692,85.125
+TGO,Togo,Sub-Saharan Africa,Lower middle income,917.718,2.963,7619925.0,61.061,20.727,41.446,56.34,2.362,
+TON,Tonga,East Asia & Pacific,Upper middle income,4788.834,3.68,105669.0,72.292,51.563,22.329,88.045,,96.093
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,17212.613,4.236,1363985.0,72.836,74.987,53.934,,0.733,
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,3528.872,3.548,11875081.0,75.599,66.7,68.821,102.333,2.383,
+TUR,Turkiye,Europe & Central Asia,Upper middle income,9395.234,3.973,82579440.0,77.737,73.977,88.662,62.578,2.69,111.91
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,4365.115,3.64,6803944.0,69.405,,47.049,37.656,,84.108
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,31780.522,4.502,43166.0,77.691,,92.94,,,91.206
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,5058.853,3.704,10581.0,66.109,,61.241,,,80.22
+UGA,Uganda,Sub-Saharan Africa,Low income,822.171,2.915,42999637.0,66.354,11.726,27.837,39.361,1.718,
+UKR,Ukraine,Europe & Central Asia,Upper middle income,3619.862,3.559,44957458.0,73.92,70.125,69.353,90.511,4.068,84.457
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,45938.608,4.662,9445785.0,82.596,99.15,85.03,163.822,,101.747
+GBR,United Kingdom,Europe & Central Asia,High income,43160.684,4.635,66628000.0,81.369,92.517,82.67,65.004,1.985,117.157
+USA,United States,North America,High income,65227.957,4.814,330226227.0,78.788,89.43,80.13,26.258,3.409,100.063
+URY,Uruguay,Latin America & Caribbean,High income,18315.735,4.263,3397206.0,77.503,83.352,95.348,49.745,2.006,119.849
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,2128.661,3.328,32964701.0,72.093,70.4,50.592,62.3,,96.207
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,3635.623,3.561,291985.0,70.783,,23.502,85.292,,
+VEN,"Venezuela, RB",Latin America & Caribbean,Lower middle income,2523.115,3.402,28938098.0,72.766,49.05,89.103,58.129,1.792,
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,3440.9,3.537,97173776.0,74.211,68.662,34.624,164.704,,94.655
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,High income,38633.53,4.587,106669.0,79.668,,95.086,155.423,,
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,3656.858,3.563,4685306.0,75.811,70.623,85.814,68.993,,90.314
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,1258.986,3.1,18513839.0,62.914,14.472,43.49,68.791,1.256,
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,2184.522,3.339,15271368.0,61.06,26.588,36.184,36.518,0.653,
